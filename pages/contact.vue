@@ -21,12 +21,12 @@ definePageMeta({
         </p>
         <div class="mt-5">
           <div class="flex items-center mt-2 space-x-2">
-            <Icon class="text-gray-400 w-4 h-4" name="uil:map-marker" />
+            <Icon class="text-brand-teal w-4 h-4" name="uil:map-marker" />
             <span>Tønsberg</span>
           </div>
           <div class="flex items-center mt-2 space-x-2">
-            <Icon class="text-gray-400 w-4 h-4" name="uil:envelope" /><a
-              href="mailto:andre@bogentech.no"
+            <Icon class="text-brand-teal w-4 h-4" name="uil:envelope" /><a
+              href="mailto:andre@bogentech.no" class="hover:text-brand-teal"
               >andre@bogentech.no</a
             >
           </div>

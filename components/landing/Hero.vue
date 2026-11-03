@@ -9,7 +9,7 @@
       <h1 class="text-5xl lg:text-6xl xl:text-7xl font-bold lg:tracking-tight">
         Med fokus på teknologi og idéer
       </h1>
-      <h2 class="mt-10 text-l lg:text-xl xl:text-2xl font-bold lg:tracking-tight">
+      <h2 class="mt-10 text-brand-teal dark:text-brand-aqua text-l lg:text-xl xl:text-2xl font-bold lg:tracking-tight">
         Alt starter med en idé!
       </h2>
       <p class="text-lg mt-1 max-w-xl">

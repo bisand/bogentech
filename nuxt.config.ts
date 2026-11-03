@@ -3,6 +3,19 @@ import { type RedisOptions } from "unstorage/drivers/redis";
 export default defineNuxtConfig({
   compatibilityDate: "2024-11-01",
   devtools: { enabled: true },
+  app: {
+    head: {
+      title: "BogenTech",
+      meta: [{ name: "theme-color", content: "#1C7C8C" }],
+      link: [
+        { rel: "icon", type: "image/svg+xml", href: "/brand/bogentech-mark-teal.svg" },
+        { rel: "icon", type: "image/png", sizes: "32x32", href: "/favicon-32x32.png" },
+        { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
+        { rel: "manifest", href: "/site.webmanifest" },
+        { rel: "preload", href: "/fonts/Orbitron-VF.ttf", as: "font", type: "font/ttf", crossorigin: "" },
+      ],
+    },
+  },
   css: [],
   modules: [
     "nuxt-icon",

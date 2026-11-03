@@ -21,10 +21,10 @@ const sizes = {
 };
 
 const styles = {
-  outline: "bg-white border-2 border-black hover:bg-gray-100 text-black",
-  primary: "bg-black text-white hover:bg-gray-800 border-2 border-transparent dark:bg-stone-600 dark:hover:bg-stone-500 dark:text-gray-200",
-  inverted: "bg-white text-black border-2 border-transparent",
-  muted: "bg-gray-100 hover:bg-gray-200 border-2 border-transparent",
+  outline: "bg-white border-2 border-brand-teal hover:bg-brand-wash text-brand-teal dark:bg-transparent dark:border-brand-aqua dark:text-brand-aqua dark:hover:bg-brand-ink",
+  primary: "bg-brand-teal text-white hover:bg-brand-deep border-2 border-transparent dark:bg-brand-mid dark:hover:bg-brand-teal dark:text-white",
+  inverted: "bg-white text-brand-ink hover:bg-brand-pale border-2 border-transparent",
+  muted: "bg-brand-wash hover:bg-brand-rule border-2 border-transparent",
 };
 </script>
 
@@ -32,7 +32,7 @@ const styles = {
   <NuxtLink
     :href="href"
     :class="[
-      'rounded text-center transition focus-visible:ring-2 ring-offset-2 ring-gray-200',
+      'rounded text-center transition focus-visible:ring-2 ring-offset-2 ring-brand-light-teal',
       block && 'w-full',
       sizes[props.size],
       styles[styleName],

@@ -1,6 +1,4 @@
 <script setup>
-import { NuxtImg } from '#components';
-
 const menuitems = [
   {
     title: "Hjem",
@@ -42,11 +40,11 @@ const open = ref(false);
 <template>
   <LandingContainer class="">
     <header
-      class="w-full max-w-screen-xl flex flex-col lg:flex-row justify-between items-center py-5 px-10 bg-background/45 backdrop-blur-lg border-b border-gray-200 dark:border-gray-700 fixed top-0 z-50">
+      class="w-full max-w-screen-xl flex flex-col lg:flex-row justify-between items-center py-5 px-10 bg-white/70 dark:bg-brand-night/70 backdrop-blur-lg border-b border-brand-rule dark:border-brand-ink fixed top-0 z-50">
       <div class="flex w-full lg:w-auto items-center justify-between">
-        <a href="/" class="text-4xl flex flex-row items-baseline">
-          <NuxtImg src="/bogentech.svg" alt="BogenTech" width="32" height="40" /><span class="font-bold text-slate-800 dark:text-slate-500 ml-2">Bogen</span><span
-            class="text-slate-500">Tech</span>
+        <a href="/" class="flex items-center">
+          <img src="/brand/bogentech-logo-teal.svg" alt="BogenTech" class="h-10 w-auto dark:hidden" />
+          <img src="/brand/bogentech-logo-on-dark.svg" alt="BogenTech" class="h-10 w-auto hidden dark:block" />
         </a>
         <div class="block lg:hidden">
           <button @click="open = !open" class="text-gray-800 dark:text-gray-400">
@@ -64,9 +62,9 @@ const open = ref(false);
         <ul class="flex flex-col lg:flex-row lg:gap-3">
           <li v-for="item of menuitems">
             <NuxtLink v-if="!item.reqireAuth || item.reqireAuth && auth.loggedIn" :href="item.path" @click="open = !open" :external="item.external"
-              :target="item.external ? '_blank' : '_self'" class="flex lg:px-3 py-2 font-bold text-gray-800 dark:text-gray-300 hover:text-gray-900 dark:hover:text-gray-50">
+              :target="item.external ? '_blank' : '_self'" class="flex lg:px-3 py-2 font-semibold text-brand-ink dark:text-brand-pale hover:text-brand-teal dark:hover:text-brand-aqua">
               {{ item.title }}
-              <Icon v-if="item.external" size="0.5em" class="flex lg:px-3 py-2 text-gray-800 dark:text-gray-300 hover:text-gray-900 dark:hover:text-gray-50" name="uil:external-link-alt" />
+              <Icon v-if="item.external" size="0.5em" class="flex lg:px-3 py-2" name="uil:external-link-alt" />
             </NuxtLink>
           </li>
         </ul>

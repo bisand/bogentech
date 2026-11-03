@@ -14,7 +14,7 @@ WORKDIR /app
 RUN npm install -g pnpm
 # COPY --from=deps /app/node_modules ./node_modules
 COPY . .
-RUN pnpm install && \
+RUN pnpm install --prod=false && \
     npm rebuild --arch=x64 --platform=linux --libc=musl sharp && \
     pnpm run build
 RUN mkdir -p /app/.output/server/node_modules/unstorage/drivers/

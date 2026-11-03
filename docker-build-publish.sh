@@ -30,8 +30,8 @@ echo "$NEW_VERSION" > VERSION
 # Update the version in the package.json file
 jq ".version = \"$NEW_VERSION\"" package.json > temp.json && mv temp.json package.json
 
-# Build the Docker image. One for the API and one for the client
-docker build --file Dockerfile --build-arg VERSION=$NEW_VERSION -t bisand/bogentech-web:$NEW_VERSION -t bisand/bogentech-web:latest .
+# Build for the homelab k3s nodes (amd64), also when run on Apple Silicon
+docker build --platform linux/amd64 --file Dockerfile --build-arg VERSION=$NEW_VERSION -t bisand/bogentech-web:$NEW_VERSION -t bisand/bogentech-web:latest .
 
 # Push the images to Docker Hub
 docker push bisand/bogentech-web:$NEW_VERSION

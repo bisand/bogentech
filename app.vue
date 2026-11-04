@@ -8,17 +8,24 @@ console.log(colorMode.preference)
   </NuxtLayout>
 </template>
 <style>
+/* Design manual v1.2: IBM Plex Mono for all text; Orbitron lives only in the logo SVGs */
 @font-face {
-  font-family: "Orbitron";
-  src: url("/fonts/Orbitron-VF.ttf") format("truetype");
-  font-weight: 400 900;
+  font-family: "IBM Plex Mono";
+  src: url("/fonts/IBMPlexMono-Regular.ttf") format("truetype");
+  font-weight: 400;
   font-display: swap;
 }
-
-/* Design manual: Orbitron for headings and short labels only */
-h1, h2, h3 {
-  font-family: "Orbitron", sans-serif;
-  letter-spacing: 0.02em;
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("/fonts/IBMPlexMono-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("/fonts/IBMPlexMono-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
 }
 
 body {

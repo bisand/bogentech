@@ -29,8 +29,8 @@ export default {
         },
       },
       fontFamily: {
-        display: ["Orbitron", "sans-serif"],
-        sans: ["Inter", "-apple-system", "BlinkMacSystemFont", '"Segoe UI"', "Helvetica", "Arial", "sans-serif"],
+        sans: ['"IBM Plex Mono"', "ui-monospace", "Menlo", "monospace"],
+        mono: ['"IBM Plex Mono"', "ui-monospace", "Menlo", "monospace"],
       },
     },
   },

@@ -16,7 +16,7 @@ definePageMeta({
         <h2 class="font-medium text-2xl">
           Kontakt BogenTech
         </h2>
-        <p class="text-lg leading-relaxed mt-3">
+        <p class="leading-relaxed mt-3">
           Har du spørsmål. Fyll ut skjemaet, <br>eller send oss en e-post.
         </p>
         <div class="mt-5">

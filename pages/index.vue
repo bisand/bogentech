@@ -129,8 +129,8 @@ function countUp() {
           <span v-for="(w, i) in heroWords" :key="i" class="rv inline-block mr-[0.25em]" :style="{ '--d': i + 1 }">{{ w }}</span>
         </h1>
         <p class="rv mt-8 max-w-xl text-lg text-brand-muted dark:text-brand-pale" style="--d: 10">
-          {{ t("Alt starter med en idé. Vi tar den fra skisse til lansert produkt: arkitektur, kode, design og drift, med Rust i kjernen.",
-               "Everything starts with an idea. We take it from sketch to shipped product: architecture, code, design and operations, with Rust at the core.") }}
+          {{ t("Alt starter med en idé. Vi tar den fra skisse til lansert produkt: arkitektur, kode, design og drift.",
+               "Everything starts with an idea. We take it from sketch to shipped product: architecture, code, design and operations.") }}
         </p>
         <div class="rv mt-10 flex flex-wrap gap-3" style="--d: 11">
           <LandingLink href="#arbeid">{{ t("Se arbeidet vårt", "See our work") }} ↓</LandingLink>
@@ -202,11 +202,11 @@ function countUp() {
       <ol class="mt-16 grid md:grid-cols-3 gap-10">
         <li v-for="(s, i) in en ? [
           { t: 'Idea', b: 'We find the problem worth solving, and sketch the smallest version that solves it.' },
-          { t: 'Build', b: 'Fast, safe code with Rust at the core. Short cycles, real users early, no decoration that is not needed.' },
+          { t: 'Build', b: 'Software that is fast, secure and stable from day one. Short cycles, real users early, no decoration that is not needed.' },
           { t: 'Launch', b: 'Website, distribution and operations. The product out in the world, and we stay on board.' },
         ] : [
           { t: 'Idé', b: 'Vi finner problemet som er verdt å løse, og skisserer den minste versjonen som løser det.' },
-          { t: 'Bygg', b: 'Rask, trygg kode med Rust i kjernen. Korte runder, ekte brukere tidlig, ingen pynt som ikke trengs.' },
+          { t: 'Bygg', b: 'Programvare som er rask, sikker og stabil fra første dag. Korte runder, ekte brukere tidlig, ingen pynt som ikke trengs.' },
           { t: 'Lansering', b: 'Nettside, distribusjon og drift. Produktet ut i verden, og vi blir med videre.' },
         ]" :key="s.t" class="rv step" :style="{ '--d': i * 2 }">
           <span class="step__n">0{{ i + 1 }}</span>

@@ -1,7 +1,11 @@
+<script setup>
+const { t } = useLang();
+</script>
+
 <template>
   <footer class="my-20">
     <p class="text-center text-sm text-brand-muted">
-      Copyright © {{ new Date().getFullYear() }} BogenTech. All rights reserved.
+      Copyright © {{ new Date().getFullYear() }} BogenTech. {{ t("Alle rettigheter forbeholdt.", "All rights reserved.") }}
     </p>
     <!--
       Can we ask you a favor 🙏

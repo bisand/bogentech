@@ -1,8 +1,10 @@
 <script setup>
 definePageMeta({
   layout: "landing",
+  alias: ["/en/about"],
 });
 
+const { t } = useLang();
 const TeamImg1 = "https://source.unsplash.com/IF9TK5Uy-KI";
 const TeamImg2 = "https://source.unsplash.com/iEEBWgY_6lA";
 const TeamImg3 = "https://source.unsplash.com/ZHvM3XIOHoE";
@@ -41,8 +43,8 @@ const team = [
 <template>
   <LandingContainer class="mt-32 px-10">
     <LandingSectionhead>
-      <template v-slot:title>Om oss</template>
-      <template v-slot:desc>Utvikling av teknologi basert på idéer og kompetanse...</template>
+      <template v-slot:title>{{ t("Om oss", "About us") }}</template>
+      <template v-slot:desc>{{ t("Utvikling av teknologi basert på idéer og kompetanse...", "Building technology from ideas and expertise...") }}</template>
     </LandingSectionhead>
 
     <div class="flex flex-col gap-3 mx-auto max-w-4xl mt-16">

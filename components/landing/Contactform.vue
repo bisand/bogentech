@@ -1,4 +1,5 @@
 <script setup>
+const { t } = useLang();
 onMounted(() => {
   const form = document.getElementById("form");
   const result = document.getElementById("result");
@@ -14,7 +15,7 @@ onMounted(() => {
     const object = Object.fromEntries(formData);
     const json = JSON.stringify(object);
 
-    result.innerHTML = "Sending...";
+    result.innerHTML = t("Sender...", "Sending...");
 
     fetch("https://api.web3forms.com/submit", {
       method: "POST",
@@ -71,44 +72,44 @@ onMounted(() => {
     <div class="mb-5">
       <input
         type="text"
-        placeholder="Fullt navn"
+        :placeholder="t('Fullt navn', 'Full name')"
         required
         class="w-full px-4 py-3 border-2 placeholder:text-gray-400 dark:placeholder:text-gray-600 rounded-md outline-none focus:ring-4 border-brand-rule focus:border-brand-teal ring-brand-pale/50 dark:bg-brand-ink dark:border-brand-deep dark:focus:border-brand-mid dark:ring-brand-deep/50"
         name="name"
       />
       <div class="empty-feedback invalid-feedback text-red-400 text-sm mt-1">
-        Vennligst skriv inn fullt navn.
+        {{ t("Vennligst skriv inn fullt navn.", "Please enter your full name.") }}
       </div>
     </div>
     <div class="mb-5">
-      <label for="email_address" class="sr-only">e-postadresse</label
+      <label for="email_address" class="sr-only">{{ t("e-postadresse", "email address") }}</label
       ><input
         id="email_address"
         type="email"
-        placeholder="e-postadresse"
+        :placeholder="t('e-postadresse', 'email address')"
         name="email"
         required
         class="w-full px-4 py-3 border-2 placeholder:text-gray-400 dark:placeholder:text-gray-600 rounded-md outline-none focus:ring-4 border-brand-rule focus:border-brand-teal ring-brand-pale/50 dark:bg-brand-ink dark:border-brand-deep dark:focus:border-brand-mid dark:ring-brand-deep/50"
       />
       <div class="empty-feedback text-red-400 text-sm mt-1">
-        Vennligst skriv inn e-postadresse.
+        {{ t("Vennligst skriv inn e-postadresse.", "Please enter your email address.") }}
       </div>
       <div class="invalid-feedback text-red-400 text-sm mt-1">
-        Vennligst skriv inn en gyldig e-postadresse.
+        {{ t("Vennligst skriv inn en gyldig e-postadresse.", "Please enter a valid email address.") }}
       </div>
     </div>
     <div class="mb-3">
       <textarea
         name="message"
         required
-        placeholder="Din melding"
+        :placeholder="t('Din melding', 'Your message')"
         class="w-full px-4 py-3 border-2 placeholder:text-gray-400 dark:placeholder:text-gray-600 rounded-md outline-none focus:ring-4 border-brand-rule focus:border-brand-teal ring-brand-pale/50 dark:bg-brand-ink dark:border-brand-deep dark:focus:border-brand-mid dark:ring-brand-deep/50"
       ></textarea>
       <div class="empty-feedback invalid-feedback text-red-400 text-sm mt-1">
-        Skriv en melding.
+        {{ t("Skriv en melding.", "Please write a message.") }}
       </div>
     </div>
-    <LandingButton type="submit" size="lg" block>Send melding</LandingButton>
+    <LandingButton type="submit" size="lg" block>{{ t("Send melding", "Send message") }}</LandingButton>
     <div id="result" class="mt-3 text-center"></div>
   </form>
 </template>

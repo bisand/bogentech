@@ -2,6 +2,7 @@
 definePageMeta({
   layout: "landing",
   middleware: ['auth-logged-in'],
+  alias: ['/en/dashboard'],
 })
 const { data } = await useFetch('/api/hello')
 </script>

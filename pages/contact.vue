@@ -1,23 +1,25 @@
 <script setup>
 definePageMeta({
   layout: "landing",
+  alias: ["/en/contact"],
 });
+const { t } = useLang();
 </script>
 
 <template>
   <LandingContainer class="mt-32 px-10">
     <LandingSectionhead>
-      <template v-slot:title>Kontakt</template>
-      <template v-slot:desc>Vi er her for å hjelpe til.</template>
+      <template v-slot:title>{{ t("Kontakt", "Contact") }}</template>
+      <template v-slot:desc>{{ t("Vi er her for å hjelpe til.", "We are here to help.") }}</template>
     </LandingSectionhead>
 
     <div class="grid md:grid-cols-2 gap-10 mx-auto max-w-4xl mt-16">
       <div>
         <h2 class="font-medium text-2xl">
-          Kontakt BogenTech
+          {{ t("Kontakt BogenTech", "Contact BogenTech") }}
         </h2>
         <p class="leading-relaxed mt-3">
-          Har du spørsmål. Fyll ut skjemaet, <br>eller send oss en e-post.
+          {{ t("Har du spørsmål? Fyll ut skjemaet,", "Got a question? Fill in the form,") }} <br>{{ t("eller send oss en e-post.", "or send us an email.") }}
         </p>
         <div class="mt-5">
           <div class="flex items-center mt-2 space-x-2">

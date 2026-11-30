@@ -59,7 +59,6 @@ function run() {
 }
 watch([paused, offscreen], run);
 
-const count = ref(products.length);
 const root = ref<HTMLElement>();
 const morph = ref<HTMLElement>();
 const bigword = ref<HTMLElement>();
@@ -73,10 +72,7 @@ onMounted(() => {
 
   // pop in when entering, out again when leaving
   const io = new IntersectionObserver((entries) => {
-    for (const en of entries) {
-      en.target.classList.toggle("is-in", en.isIntersecting);
-      if (en.isIntersecting && en.target.querySelector("[data-count]")) countUp();
-    }
+    for (const en of entries) en.target.classList.toggle("is-in", en.isIntersecting);
   }, { rootMargin: "0px 0px -10% 0px", threshold: 0.15 });
   el.querySelectorAll(".rv").forEach((n) => io.observe(n));
 
@@ -116,19 +112,6 @@ onMounted(() => {
 });
 onBeforeUnmount(() => { clearTimeout(timer); cleanups.forEach((f) => f()); });
 
-let counting = false;
-function countUp() {
-  if (counting) return;
-  counting = true;
-  const to = products.length, t0 = performance.now() + 200;
-  const step = (now: number) => {
-    const k = Math.min(1, Math.max(0, (now - t0) / 1100));
-    count.value = Math.round(to * (1 - Math.pow(1 - k, 3)));
-    k < 1 ? requestAnimationFrame(step) : (counting = false);
-  };
-  count.value = 0;
-  requestAnimationFrame(step);
-}
 </script>
 
 <template>
@@ -179,8 +162,7 @@ function countUp() {
       <div class="rv flex flex-wrap items-end justify-between gap-6">
         <h2 class="text-3xl lg:text-5xl font-bold tracking-tight">{{ t("Vår portefølje", "Our portfolio") }}</h2>
         <p class="text-brand-muted dark:text-brand-pale max-w-sm">
-          <span data-count class="text-5xl font-bold text-brand-teal dark:text-brand-aqua tabular-nums">{{ count }}</span>
-          {{ t("produkter vi har bygget og lansert.", "products we have built and launched.") }}
+          {{ t("Produkter og verktøy vi har bygget, fra idé til lansering.", "Products and tools we have built, from idea to launch.") }}
         </p>
       </div>
 

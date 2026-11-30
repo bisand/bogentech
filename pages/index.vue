@@ -10,7 +10,7 @@ const products = [
   { name: "RegnMed", url: "https://www.regnmed.no", img: "/portfolio/regnmed.webp", stack: ["Rust", "PostgreSQL", "Astro"],
     text: "Regnskap du kan etterprøve, med åpen kildekode. Regnskapsfører og kunde jobber i den samme levende hovedboken, AI-agenter er brukere som alle andre, og brukere koster aldri ekstra.",
     en: "Accounting you can verify, with open source code. Accountant and client work in the same live ledger, AI agents are users like everyone else, and users never cost extra." },
-  { name: "Glugg", url: "https://glugg.no", img: "/portfolio/glugg.svg", icon: true, stack: ["Rust", "Web", "iOS"],
+  { name: "Glugg", url: "https://www.glugg.no", img: "/portfolio/glugg.svg", icon: true, stack: ["Rust", "Web", "iOS"],
     text: "Ende-til-ende-krypterte videomøter i nettleseren og på iPhone, med kalender og bookingside. Gjester trenger ingen konto, og serverne står i EU.",
     en: "End-to-end encrypted video meetings in the browser and on iPhone, with calendar and booking page. Guests need no account, and the servers are in the EU." },
   { name: "DeniseUI", url: "https://deniseui.eu", img: "/portfolio/deniseui.webp", stack: ["Rust", "wgpu", "WASM"],

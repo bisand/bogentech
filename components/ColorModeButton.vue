@@ -6,7 +6,7 @@ const { t } = useLang();
 
 <template>
   <div>
-    <button @click="colorMode.preference = colorMode.value === 'dark' ? 'light' : 'dark'" class="text-gray-800 dark:text-gray-400">
+    <button type="button" :aria-label="t('Bytt mellom lys og mørk modus', 'Switch between light and dark mode')" @click="colorMode.preference = colorMode.value === 'dark' ? 'light' : 'dark'" class="text-gray-800 dark:text-gray-400">
       <svg class="dark:hidden w-[24px] h-[24px] text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
         <title>{{ t('Mørk modus', 'Dark mode') }}</title>
         <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"

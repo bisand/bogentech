@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { products } from "~/data/products";
 definePageMeta({ layout: "landing", alias: ["/en"] });
 const { en, t, link } = useLang();
 usePageMeta(
@@ -7,44 +8,6 @@ usePageMeta(
    "BogenTech is a product studio in Tønsberg, Norway. We turn ideas into products people actually use, like Kvad, RegnMed, Glugg, Networco and Alpymist."],
 );
 
-const products = [
-  { name: "Kvad", url: "https://kvad.eu", img: "/portfolio/kvad.webp", stack: ["Rust", "Metal", "SvelteKit"],
-    text: "LLM-motor i Rust, skrevet fra aritmetikken og opp. Kjører språk-, bilde- og videomodeller lokalt på Mac, med web-UI, CLI og OpenAI-kompatibelt API.",
-    en: "LLM engine in Rust, written from the arithmetic up. Runs language, image and video models locally on your Mac, with a web UI, CLI and an OpenAI-compatible API." },
-  { name: "RegnMed", url: "https://www.regnmed.no", img: "/portfolio/regnmed.webp", stack: ["Rust", "PostgreSQL", "Astro"],
-    text: "Regnskap du kan etterprøve, med åpen kildekode. Regnskapsfører og kunde jobber i den samme levende hovedboken, AI-agenter er brukere som alle andre, og brukere koster aldri ekstra.",
-    en: "Accounting you can verify, with open source code. Accountant and client work in the same live ledger, AI agents are users like everyone else, and users never cost extra." },
-  { name: "Glugg", url: "https://www.glugg.no", img: "/portfolio/glugg.webp", stack: ["Rust", "Web", "iOS"],
-    text: "Ende-til-ende-krypterte videomøter i nettleseren og på iPhone, med kalender og bookingside. Gjester trenger ingen konto, og serverne står i EU.",
-    en: "End-to-end encrypted video meetings in the browser and on iPhone, with calendar and booking page. Guests need no account, and the servers are in the EU." },
-  { name: "Networco", url: "https://networco.no", img: "/portfolio/networco.webp", stack: ["Next.js", ".NET", "Go", "iOS", "Android"],
-    text: "HR-tech for korttidsjobber som kobler arbeidsgivere med unge som vil jobbe. Søknad, chat, videointervju og onboarding i én app, på nett, iOS og Android.",
-    en: "HR tech for short-term jobs that connects employers with young people who want to work. Applications, chat, video interviews and onboarding in one app, on the web, iOS and Android." },
-  { name: "DeniseUI", url: "https://deniseui.eu", img: "/portfolio/deniseui.webp", stack: ["Rust", "wgpu", "WASM"],
-    text: "UI-verktøysett i Rust som tegner rett til skjermen på innebygd Linux uten skrivebordsmiljø, med en visuell skjemadesigner.",
-    en: "UI toolkit in Rust that draws straight to the screen on embedded Linux with no desktop environment, plus a visual form designer." },
-  { name: "Alpymist", url: "https://alpymist.org", img: "/portfolio/alpymist.webp", stack: ["Alpine", "Wayland", "Rust"],
-    text: "Linux-distribusjon bygget på Alpine, med et ferdig kuratert Hyprland-skrivebord. Sikker som standard, levert kun som signerte pakker.",
-    en: "Linux distribution built on Alpine, with a curated Hyprland desktop out of the box. Secure by default, shipped only as signed packages." },
-  { name: "Oldpad", url: "https://bisand.github.io/oldpad/", img: "/portfolio/oldpad.webp", stack: ["Rust", "Homey", "Home Assistant"],
-    text: "Gjør en gammel iPad eller Kindle om til et veggpanel for lys, varme, musikk og vær. Gratis, åpen kildekode og selvhostet.",
-    en: "Turns an old iPad or Kindle into a wall panel for lights, heating, music and weather. Free, open source and self-hosted." },
-  { name: "ctail", url: "https://bisand.github.io/ctail/", img: "/portfolio/ctail.webp", stack: ["Rust", "Swift", "macOS"],
-    text: "Native logg-tailer for macOS: tail -f med regex-farger, faner, søk og AI-assistent. Åpner gigabytefiler på et øyeblikk.",
-    en: "Native log tailer for macOS: tail -f with regex colours, tabs, search and an AI assistant. Opens gigabyte files instantly." },
-  { name: "Squint", url: "https://github.com/bisand/squint", img: "/portfolio/squint.webp", icon: true, stack: ["Rust", "macOS", "Windows", "Linux"],
-    text: "Teksteditor for filer som er for store for teksteditorer. Åpner filer i alle størrelser på et øyeblikk, med syntaksutheving, og lar deg endre og lagre.",
-    en: "A text editor for files too big for text editors. Opens files of any size instantly, with syntax highlighting, and lets you edit and save." },
-  { name: "myenergi for Homey", url: "https://homey.app/a/net.biseth.myenergi/", img: "/portfolio/homey-myenergi.webp", stack: ["Homey", "TypeScript"],
-    text: "Homey-app som overvåker og styrer Zappi, Eddi, Harvi og Libbi fra myenergi. Lad bilen eller varm opp vannet når strømmen er billigst, eller når solcellene leverer.",
-    en: "Homey app that monitors and controls myenergi's Zappi, Eddi, Harvi and Libbi. Charge the car or heat the water when power is cheapest, or when the solar panels deliver." },
-  { name: "tibber-api", url: "https://github.com/bisand/tibber-api", img: "/portfolio/tibber-api.webp", stack: ["TypeScript", "Node.js", "GraphQL"],
-    text: "Åpen kildekode-bibliotek for Node.js som henter priser og forbruk fra Tibber API, og sanntidsdata fra Tibber Pulse.",
-    en: "Open-source Node.js library that fetches prices and consumption from the Tibber API, and live data from Tibber Pulse." },
-  { name: "Tibber for Node-RED", url: "https://flows.nodered.org/node/node-red-contrib-tibber-api", img: "/portfolio/node-red-tibber.webp", stack: ["Node-RED", "Node.js"],
-    text: "Node-RED-noder som henter strømpriser og forbruk fra Tibber, og strømmer sanntidsdata fra Tibber Pulse rett inn i automasjonene dine.",
-    en: "Node-RED nodes that fetch power prices and consumption from Tibber, and stream live data from Tibber Pulse straight into your automations." },
-];
 
 // The portfolio as structured data, so search engines and agents can read the products without parsing the page.
 useHead(() => ({

@@ -5,6 +5,8 @@ export default defineEventHandler((event) => {
   const proto = getRequestHeader(event, "x-forwarded-proto")?.split(",")[0].trim();
   const apex = host === "bogentech.no" || host.startsWith("bogentech.no:");
   const www = host === "www.bogentech.no" || host.startsWith("www.bogentech.no:");
+  // Only over https; no includeSubDomains, since other bogentech.no hosts may not all have TLS.
+  if (proto === "https") setResponseHeader(event, "strict-transport-security", "max-age=31536000");
   if (apex || (www && proto === "http")) {
     return sendRedirect(event, `https://www.bogentech.no${event.path}`, 301);
   }

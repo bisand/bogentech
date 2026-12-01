@@ -2,6 +2,8 @@
 definePageMeta({
   layout: "landing",
 });
+// Template placeholder page, not linked anywhere: keep it out of search results.
+useSeoMeta({ robots: "noindex" });
 
 const pricing = [
   {

@@ -4,6 +4,11 @@ definePageMeta({
   alias: ["/en/contact"],
 });
 const { t } = useLang();
+usePageMeta(
+  ["Kontakt · BogenTech", "Contact · BogenTech"],
+  ["Ta kontakt med BogenTech i Tønsberg om et produkt, et oppdrag eller en idé.",
+   "Get in touch with BogenTech in Tønsberg, Norway, about a product, a project or an idea."],
+);
 </script>
 
 <template>

@@ -4,6 +4,7 @@ definePageMeta({
   middleware: ['auth-logged-in'],
   alias: ['/en/dashboard'],
 })
+useSeoMeta({ robots: 'noindex' })
 const { data } = await useFetch('/api/hello')
 </script>
 

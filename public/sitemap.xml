@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://www.bogentech.no/</loc><xhtml:link rel="alternate" hreflang="nb" href="https://www.bogentech.no/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.bogentech.no/en"/></url>
+  <url><loc>https://www.bogentech.no/en</loc><xhtml:link rel="alternate" hreflang="nb" href="https://www.bogentech.no/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.bogentech.no/en"/></url>
+  <url><loc>https://www.bogentech.no/about</loc><xhtml:link rel="alternate" hreflang="nb" href="https://www.bogentech.no/about"/><xhtml:link rel="alternate" hreflang="en" href="https://www.bogentech.no/en/about"/></url>
+  <url><loc>https://www.bogentech.no/en/about</loc><xhtml:link rel="alternate" hreflang="nb" href="https://www.bogentech.no/about"/><xhtml:link rel="alternate" hreflang="en" href="https://www.bogentech.no/en/about"/></url>
+  <url><loc>https://www.bogentech.no/contact</loc><xhtml:link rel="alternate" hreflang="nb" href="https://www.bogentech.no/contact"/><xhtml:link rel="alternate" hreflang="en" href="https://www.bogentech.no/en/contact"/></url>
+  <url><loc>https://www.bogentech.no/en/contact</loc><xhtml:link rel="alternate" hreflang="nb" href="https://www.bogentech.no/contact"/><xhtml:link rel="alternate" hreflang="en" href="https://www.bogentech.no/en/contact"/></url>
+</urlset>

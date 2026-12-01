@@ -63,7 +63,7 @@ const products = [
       </div>
 
       <div class="flex flex-col gap-2 border-t border-brand-muted/20 px-5 py-6 text-xs text-brand-muted sm:flex-row sm:items-center sm:justify-between">
-        <p>© {{ new Date().getFullYear() }} BogenTech. {{ t("Alle rettigheter forbeholdt.", "All rights reserved.") }}</p>
+        <p>© {{ new Date().getFullYear() }} BogenTech AS · {{ t("Org.nr.", "Org. no.") }} 935 115 086 · {{ t("Alle rettigheter forbeholdt.", "All rights reserved.") }}</p>
         <!-- Template attribution backlink, kept on request of the template author. -->
         <p>
           Made by <a href="https://github.com/bisand" target="_blank" rel="noopener" class="hover:underline">bisand</a>

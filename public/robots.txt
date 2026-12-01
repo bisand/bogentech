@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /en/dashboard
+Disallow: /api/
+
+Sitemap: https://www.bogentech.no/sitemap.xml

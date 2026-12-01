@@ -5,6 +5,11 @@ definePageMeta({
 });
 
 const { t, link } = useLang();
+usePageMeta(
+  ["Om oss · BogenTech", "About us · BogenTech"],
+  ["BogenTech er et lite produktstudio i Tønsberg med tiår med erfaring fra programvareutvikling, innebygd Linux og mikrokontrollere.",
+   "BogenTech is a small product studio in Tønsberg, Norway, with decades of experience in software development, embedded Linux and microcontrollers."],
+);
 </script>
 
 <template>

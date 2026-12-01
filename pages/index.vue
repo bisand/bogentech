@@ -1,7 +1,11 @@
 <script setup lang="ts">
 definePageMeta({ layout: "landing", alias: ["/en"] });
 const { en, t, link } = useLang();
-useHead(() => ({ title: t("BogenTech · Produktstudio", "BogenTech · Product studio") }));
+usePageMeta(
+  ["BogenTech · Produktstudio", "BogenTech · Product studio"],
+  ["BogenTech er et produktstudio i Tønsberg. Vi gjør idéer om til produkter folk faktisk bruker, som Kvad, RegnMed, Glugg, Networco og Alpymist.",
+   "BogenTech is a product studio in Tønsberg, Norway. We turn ideas into products people actually use, like Kvad, RegnMed, Glugg, Networco and Alpymist."],
+);
 
 const products = [
   { name: "Kvad", url: "https://kvad.eu", img: "/portfolio/kvad.webp", stack: ["Rust", "Metal", "SvelteKit"],
@@ -41,6 +45,21 @@ const products = [
     text: "Node-RED-noder som henter strømpriser og forbruk fra Tibber, og strømmer sanntidsdata fra Tibber Pulse rett inn i automasjonene dine.",
     en: "Node-RED nodes that fetch power prices and consumption from Tibber, and stream live data from Tibber Pulse straight into your automations." },
 ];
+
+// The portfolio as structured data, so search engines and agents can read the products without parsing the page.
+useHead(() => ({
+  script: [{ type: "application/ld+json", innerHTML: JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: t("BogenTechs portefølje", "BogenTech portfolio"),
+    itemListElement: products.map((p, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      item: { "@type": "SoftwareApplication", name: p.name, url: p.url, description: en.value ? p.en : p.text,
+        creator: { "@id": "https://www.bogentech.no/#org" } },
+    })),
+  }) }],
+}));
 const host = (u: string) => new URL(u).host + new URL(u).pathname.replace(/\/$/, "");
 
 const heroWords = computed(() => t("Vi gjør idéer om til produkter folk faktisk bruker.", "We turn ideas into products people actually use.").split(" "));

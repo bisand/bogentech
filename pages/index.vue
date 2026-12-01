@@ -269,7 +269,8 @@ onBeforeUnmount(() => { clearTimeout(timer); cleanups.forEach((f) => f()); });
 .chip { font-size: 12px; padding: 4px 10px; border-radius: 999px; border: 1px solid rgb(127 127 127 / .35); }
 
 /* giant word: outline that fills left to right as you scroll */
-.bigword__text { margin: 0; text-align: center; font-weight: 700; letter-spacing: -0.06em; line-height: .9; white-space: nowrap;
+/* padding grows the background box so the fill reaches accents (É) above the tight line box; negative margin keeps layout */
+.bigword__text { margin: -.2em 0; padding: .2em 0; text-align: center; font-weight: 700; letter-spacing: -0.06em; line-height: .9; white-space: nowrap;
   font-size: clamp(48px, 13.5vw, 220px);
   color: transparent; -webkit-text-stroke: 1px rgb(28 124 140 / .45);
   background: linear-gradient(90deg, #1C7C8C calc(var(--p, 1) * 100%), transparent calc(var(--p, 1) * 100%));

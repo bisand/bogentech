@@ -16,6 +16,7 @@ const products = [
   { title: "Networco", to: "https://networco.no" },
   { title: "Alpymist", to: "https://alpymist.org" },
   { title: "DeniseUI", to: "https://deniseui.eu" },
+  { title: "Squint", to: "https://github.com/bisand/squint" },
 ];
 </script>
 
